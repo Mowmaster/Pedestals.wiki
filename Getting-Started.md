@@ -1,4 +1,4 @@
-### Watch the VDoc here: [Link](https://youtu.be/RQM4AatFDl4)
+### Watch the VDoc here: [Link]()
 
 **Materials needed to get started:**
 - 1x Diamond
