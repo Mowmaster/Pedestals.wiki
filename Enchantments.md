@@ -1,5 +1,6 @@
 # Enchanting Pedestal Upgrades
-This is a general Overview of the enchants available, more detailed info will be included in the individual upgrades documentation.
+- Link to VDoc: [LINK](https://youtu.be/b0iFUoqnp4U)
+- This is a general Overview of the enchants available, more detailed info will be included in the individual upgrades documentation.
 
 ### Pedestal Upgrades can be Enchanted with up to 5 Different Enchantments
 - Pedestal Capacity
