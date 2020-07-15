@@ -3,7 +3,9 @@
 <details open>
 <summary>[[Getting Started]]</summary>
 
+* [[Linking Pedestals]]
 * [[Enchantments]]
-* [[Upgrades]]
+* [[Pedestal Augments]]
+* [[Redstone Control]]
 
 </details>
