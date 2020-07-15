@@ -1,0 +1,89 @@
+# Enchanting Pedestal Upgrades
+This is a general Overview of the enchants available, more detailed info will be included in the individual upgrades documentation.
+
+### Pedestal Upgrades can be Enchanted with up to 5 Different Enchantments
+- Pedestal Capacity
+- Pedestal Range
+- Pedestal Speed
+- Silktouch (Vanilla)
+- Fortune (Vanilla)
+
+The first 3 Can be enchanted directly onto the upgrades using an enchanting table, the enchanting upgrade, or with books in the anvil/ anvil upgrade.
+The last 2 (Vanilla) enchantments **HAVE** to be applied using the Anvil Upgrade.
+
+## Pedestal Capacity
+(Light Grey or Aqua Tooltip Text)
+
+Generally this will increase the amount of items being handled by an upgrade, with XP upgrades it will increase the amount of xp the upgrade can handle and store.
+**Tooltip Examples:**    
+"Dropped Stack Size","Transfer Rate","Items Smelted/Crushed/Sawn Per Operation","Recipes Crafted Per Operation"
+
+### Typical Increase Interval By Enchantment Level
+- 0 : 1 Item
+- 1 : 4 Items
+- 2 : 8 Items
+- 3 : 16 Items
+- 4 : 32 items
+- 5 : 64 Items
+
+There are some exceptions to this norm, like the Crafting Upgrade, which maxes out at 16 'crafts' at one time, or the XP Upgrades which max XP capacity can range from 10 levels to 1000000 levels of storage.
+
+
+## Pedestal Range
+(White Tooltip Text)
+
+This Enchant increases the range or area of effect of upgrades, **Tooltip Examples** Include:
+"Dropper/Breaker/Placer Range","Effected Area","Teleporter Range"
+
+Range usually is a height/depth distance(Above or below the pedestal respective to its placement) and AOE Effected Area is a 3 Dimensional Cube of area under the effects of the upgrade.
+
+### Typical Range Increase By Enchantment Level
+- 0 : 1 Block
+- 1 : 2 Blocks
+- 2 : 4 Blocks
+- 3 : 8 Blocks
+- 4 : 12 Blocks
+- 5 : 16 Blocks
+
+### Typical AOE Increase By Enchantment Level
+- (X)x(Y)x(Z)
+- (Y) heights will vary by upgrade
+- 0 : 3x(Y)x3
+- 1 : 5x(Y)x5
+- 2 : 7x(Y)x7
+- 3 : 9x(Y)x9
+- 4 : 11x(Y)x11
+- 5 : 13x(Y)x13
+
+
+## Pedestal Speed
+(Red Tooltip Text)
+
+Speed refers to the how often the upgrades function will execute, as of now, **Tooltip Examples** include: "Operational Speed"
+
+### Typical Speed Increase By Enchantment Level
+- 0 : Normal Speed (20 ticks delay)
+- 1 : 2x Speed (10 ticks Delay)
+- 2 : 4x Speed (5 ticks Delay)
+- 3 : 6x Speed (3 ticks Delay)
+- 4 : 10x Speed (2 ticks Delay)
+- 5 : 20x Speed (1 tick Delay)
+
+### Furnace/Crusher/Sawmill Speed Increase By Enchantment Level
+- 0 : Normal Speed (200 ticks delay)
+- 1 : 2x Speed (100 ticks Delay)
+- 2 : 4x Speed (50 ticks Delay)
+- 3 : 6x Speed (33 ticks Delay)
+- 4 : 10x Speed (20 ticks Delay)
+- 5 : 20x Speed (10 tick Delay)
+
+
+# Vanilla Enchants
+
+Fortune and Silktouch **HAVE** to be added using the Anvil Upgrade.
+- Fortune can be applied to any upgrade that **breaks** blocks.
+- Silk touch can also be applied to any upgrade that **breaks** blocks, as well as the cobble stone generator upgrade.
+
+
+
+
