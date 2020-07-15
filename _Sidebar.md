@@ -4,5 +4,6 @@
 <summary>[[Getting Started]]</summary>
 
 * [[Enchantments]]
+* [[Upgrades]]
 
 </details>
