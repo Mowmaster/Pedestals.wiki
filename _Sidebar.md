@@ -3,6 +3,6 @@
 <details open>
 <summary>[[Getting Started]]</summary>
 
-* [[Enchants]]
+* [[Enchantments]]
 
 </details>
