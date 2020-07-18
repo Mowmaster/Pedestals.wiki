@@ -10,7 +10,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary>[[Upgrades]]</summary>
 
 * [[Item Dropper]]
