@@ -15,6 +15,7 @@
 
 * [[Item Dropper]]
 * [[Block Placer]]
+* [[Quarry]]
 * [[Block Breaker]]
 * [[Tree Chopper]]
 * [[Mushroom Chopper]]
@@ -37,6 +38,7 @@
 * [[Filter ItemStack]]
 * [[Filter Mod]]
 * [[Filter Food]]
+* [[Filter Tag]]
 * [[Teleporter]]
 * [[Furnace]]
 * [[Crusher]]
@@ -46,7 +48,13 @@
 * [[Void]]
 * [[Milker]]
 * [[Shearer]]
+</details>
 
+<details>
+<summary>[[Tools]]</summary>
+
+* [[Linking Tool]]
+* [[Tag Tool]]
 
 </details>
 
