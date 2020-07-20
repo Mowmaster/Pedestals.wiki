@@ -2,7 +2,7 @@ Crafted with the Upgrade Base and an Ender Pearl.
 
 - Can be enchanted with Speed and Range, default is 1 teleport per second and entity spawns directly below the connected pedestal (based on pedestal direction)
 
-- Uses Enderpearls (16 fuel) and Chorus Fruit (4 Fuel) to Teleport Players, Mobs, and ItemStacks up to 40 blocks away.
+- Uses Enderpearls (16 fuel) or Chorus Fruit (4 Fuel) to Teleport Players, Mobs, and ItemStacks up to 40 blocks away.
 
 - Will not teleport if the destination is blocked, destination pedestal is powered by redstone, or if there is no fuel left. (Can teleport into fluids though)
 
