@@ -4,7 +4,10 @@ Crafted with the Upgrade Base and an Ender Pearl.
 
 - Uses Enderpearls (16 fuel) or Chorus Fruit (4 Fuel) to Teleport Players, Mobs, and ItemStacks up to 40 blocks away.
 
-- Will not teleport if the destination is blocked, destination pedestal is powered by redstone, or if there is no fuel left. (Can teleport into fluids though)
+- Will not teleport if:
+    - The destination is blocked.(Can teleport into fluids though)
+    - Destination pedestal is being powered by redstone.
+    - If there is no fuel left. 
 
 - Each block teleported uses 1 unit of fuel. (1-24 units used max) [Range Enchant will allow for more block distance to be teleported over, at no additional cost]
 
