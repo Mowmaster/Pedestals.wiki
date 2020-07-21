@@ -28,5 +28,6 @@ These Upgrades only effect the rate at which a pedestal SENDS items, so there is
     - The Capacity Upgrade Increases the amount of items sent per interval, from 4items(default), 8i, 16i, 32i, 48i, 64i.
 
 - What this means, is that if fully upgraded a pedestal can send items at a rate of 64 items per tick.
-    - A Warning, Speeding up too many pedestals in a small area can cause some lag (FPS and Server Depending on what is setup)
+    - A Warning, Speeding up too many pedestals in a small area can cause some lag (FPS and Server Depending on what is setup).
+
 ![Crazy Wheat Farm](https://media.giphy.com/media/LS3SFS9m1llByzLWI8/giphy.gif)
