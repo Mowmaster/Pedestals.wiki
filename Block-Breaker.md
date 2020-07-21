@@ -1,6 +1,7 @@
 * Crafted from any cast upgrade + diamond pickaxe
 * Mine a block from the bottom side of the pedestal (it can insta-mine obsidian)
 * Like any other upgrade you can change the way it places by utilizing the placement angle  
+* Can be enchanted using the fortune and silk touch enchant 
 
 **Example**  
 
