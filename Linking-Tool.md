@@ -1,7 +1,9 @@
-You Will Need:
+## You Will Need:
 
-1x Diamond
+![Linking Tool](https://user-images.githubusercontent.com/10681506/87324811-406b6380-c4f6-11ea-8b7f-11e724178512.png)
 
-1x Stick
+- 1x Diamond
+- 1x Stick
+- 1x of Each Dye[Red, Green, Blue]
 
-1x of each Red, Green, and Blue Dyes
+This is how to make the Linking Tool, this is a multipurpose item required to craft a lot of the basic items in the mod, get details about upgraded pedestals, and Link pedestals together.
