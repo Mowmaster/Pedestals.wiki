@@ -5,8 +5,8 @@
 
 * [[Linking Pedestals]]
 * [[Enchantments]]
-* [[Pedestal Augments]]
-* [[Redstone Control]]
+* [[Pedestal Basic Use]]
+* [[Pedestal Advanced Use]]
 
 </details>
 
