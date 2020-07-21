@@ -3,11 +3,11 @@
 <details open>
 <summary>[[Getting Started]]</summary>
 
-* [[Linking Pedestals]]
 * [[Enchantments]]
 * [[Pedestal Basic Use]]
-* [[Pedestal Advanced Use]]
 * [[Colored Pedestals]]
+* [[Linking Pedestals, and Advanced Uses]]
+
 
 </details>
 
