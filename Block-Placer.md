@@ -1,6 +1,6 @@
 * Crafted from any cast upgrade + dispenser
 * Place block from the bottom side of the pedestal
-* Like any other upgrade you can change the way it places by utilizing the placement angle  
+* Like any other upgrade you can change the way it places block by utilizing the placement angle  
 
 **Example**  
 
