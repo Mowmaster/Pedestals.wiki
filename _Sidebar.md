@@ -7,6 +7,7 @@
 * [[Enchantments]]
 * [[Pedestal Basic Use]]
 * [[Pedestal Advanced Use]]
+* [[Colored Pedestals]]
 
 </details>
 
