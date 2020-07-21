@@ -5,4 +5,5 @@
 
 **Example**  
 
-[Block Breaker mine obsidian](https://media.giphy.com/media/jp7kRMRO2rOB1eo9DC/source.gif)
+[](https://media.giphy.com/media/jp7kRMRO2rOB1eo9DC/source.gif)
+![Block Breaker mine obsidian](https://media.giphy.com/media/jp7kRMRO2rOB1eo9DC/giphy-downsized.gif)
