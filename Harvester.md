@@ -14,3 +14,5 @@ The harvester upgrade can be utilize with other farming upgrading such as farmin
 
 ## Note
 * The upgrade can be enchanted with pedestal range and pedestal speed enchantment to increase it's range and speed respectively
+* The harvester can be equipped with hoe for utilizing it's enchant, the hoe won't take durability damage when it's in the pedestal
+* The pedestal will use the tool enchantment if it's equipped with hoe otherwise it will use the upgrade enchantment
