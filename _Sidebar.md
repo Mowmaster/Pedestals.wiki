@@ -49,6 +49,9 @@
 * [[Void]]
 * [[Milker]]
 * [[Shearer]]
+* [[Auto Attacker]]
+* [[Fan]]
+* [[Potion Diffuser]]
 </details>
 
 <details>
@@ -56,6 +59,7 @@
 
 * [[Linking Tool]]
 * [[Tag Tool]]
+* [[Upgrade Tool]]
 
 </details>
 
