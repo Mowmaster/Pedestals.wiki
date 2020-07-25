@@ -6,6 +6,14 @@ An Upgrade Base + a Feather
 ## Usage 
 This Upgrade Pushes Mobs all living entities (Players/Mobs/Animals) in front of it.
 
+## Entity Filtering 
+Placing One of these blocks under the pedestal will change its behavior:
+* Netherrite Block - Doubles fan speed
+* Emerald Block - Targets Only Players
+* Diamond Block - Targets Only Monsters
+* Gold Block - Targets Only Animals
+* Iron Block - Targets Only Creatures
+
 
 ## Example
 This can be used for things like pushing mobs into a pit for a mob farm, or for some good harmless fun, trolling your friends.
