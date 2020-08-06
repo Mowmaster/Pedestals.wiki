@@ -10,7 +10,8 @@
 - Silktouch (Vanilla)
 - Fortune (Vanilla)
 
-The first 4 Can be enchanted directly onto the upgrades using an enchanting table, the enchanting upgrade, or with books in the anvil/ anvil upgrade.
+The first 4 Can be enchanted directly onto the upgrades using an enchanting table, the enchanting upgrade, or with books in the anvil/ anvil upgrade.    
+Another option available if you dont want the randomness of an enchanting table, is by using [[Focused Enchantable Books]].    
 The last 2 (Vanilla) enchantments **HAVE** to be applied using the Anvil Upgrade.
 
 ## Pedestal Capacity
