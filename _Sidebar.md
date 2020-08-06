@@ -4,7 +4,6 @@
 <summary>[[Getting Started]]</summary>
 
 * [[Enchantments]]
-* [[Focused Enchantable Books]]
 * [[Pedestal Basic Use]]
 * [[Colored Pedestals]]
 * [[Linking Pedestals, and Advanced Uses]]
