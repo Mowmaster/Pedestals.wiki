@@ -17,6 +17,9 @@
 <details>
 <summary>[[Upgrades]]</summary>
 
+<details>
+<summary>Machine Upgrades</summary>
+
 * [[Item Dropper]]
 * [[Block Placer]]
 * [[Quarry]]
@@ -27,26 +30,6 @@
 * [[Harvester]]
 * [[Grower]]
 * [[Magnet]]
-* [[Exp Magnet]]
-* [[Exp Relay]]
-* [[Exp Tank]]
-* [[Exp Bottler]]
-* [[Exp Dropper]]
-* [[Exp Enchanter]]
-* [[Exp Anvil]]
-* [[Exp Grindstone]]
-* [[Import]]
-* [[Export]]
-* [[Restock]]
-* [[Filter Enchanted]]
-* [[Filter Item]]
-* [[Filter ItemStack]]
-* [[Filter Mod]]
-* [[Filter Food]]
-* [[Filter Tag]]
-* [[Filter Enchant Count]]
-* [[Filter Enchant Fuzzy]]
-* [[Filter Enchant Exact]]
 * [[Teleporter]]
 * [[Furnace]]
 * [[Crusher]]
@@ -59,6 +42,42 @@
 * [[Auto Attacker]]
 * [[Fan]]
 * [[Potion Diffuser]]
+
+</details>
+
+<details>
+<summary>Item Transport</summary>
+
+* [[Import]]
+* [[Export]]
+* [[Restock]]
+
+</details>
+
+<details>
+<summary>Exp Transport</summary>
+
+* [[Exp Magnet]]
+* [[Exp Relay]]
+* [[Exp Tank]]
+* [[Exp Bottler]]
+* [[Exp Dropper]]
+* [[Exp Enchanter]]
+* [[Exp Anvil]]
+* [[Exp Grindstone]]
+
+</details>
+
+<details>
+<summary>Energy Transport</summary>
+
+* [[Energy Import]]
+* [[Energy Export]]
+* [[Energy Relay]]
+* [[Energy Tank]]
+
+</details>
+
 </details>
 
 <details>
