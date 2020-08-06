@@ -6,10 +6,11 @@
 - Pedestal Capacity
 - Pedestal Range
 - Pedestal Speed
+- Pedestal Area
 - Silktouch (Vanilla)
 - Fortune (Vanilla)
 
-The first 3 Can be enchanted directly onto the upgrades using an enchanting table, the enchanting upgrade, or with books in the anvil/ anvil upgrade.
+The first 4 Can be enchanted directly onto the upgrades using an enchanting table, the enchanting upgrade, or with books in the anvil/ anvil upgrade.
 The last 2 (Vanilla) enchantments **HAVE** to be applied using the Anvil Upgrade.
 
 ## Pedestal Capacity
@@ -46,16 +47,6 @@ Range usually is a height/depth distance(Above or below the pedestal respective 
 - 4 : 12 Blocks
 - 5 : 16 Blocks
 
-### Typical AOE Increase By Enchantment Level
-- (X)x(Y)x(Z)
-- (Y) heights will vary by upgrade
-- 0 : 3x(Y)x3
-- 1 : 5x(Y)x5
-- 2 : 7x(Y)x7
-- 3 : 9x(Y)x9
-- 4 : 11x(Y)x11
-- 5 : 13x(Y)x13
-
 
 ## Pedestal Speed
 (Red Tooltip Text)
@@ -77,6 +68,22 @@ Speed refers to the how often the upgrades function will execute, as of now, **T
 - 3 : 6x Speed (33 ticks Delay)
 - 4 : 10x Speed (20 ticks Delay)
 - 5 : 20x Speed (10 tick Delay)
+
+## Pedestal Area
+
+This Enchant Controls The "Effected Area"or AOE of specific upgrades.
+
+### Typical AOE Increase By Enchantment Level
+- (X)x(Y)x(Z)
+- (Y) heights will vary by upgrade
+- 0 : 3x(Y)x3
+- 1 : 5x(Y)x5
+- 2 : 7x(Y)x7
+- 3 : 9x(Y)x9
+- 4 : 11x(Y)x11
+- 5 : 13x(Y)x13
+
+The Soft Cap to an upgrades 'AOE' is enchant level 5, but this can be "OverCombined" in the [[Exp Anvil]] Upgrade to get increased 'AOE' beyond the Soft Cap.
 
 
 # Vanilla Enchants
