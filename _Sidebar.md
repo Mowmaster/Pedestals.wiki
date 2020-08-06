@@ -8,6 +8,7 @@
 * [[Colored Pedestals]]
 * [[Linking Pedestals, and Advanced Uses]]
 * [[Filtering By Entity]]
+* [[Focused Enchantable Books]]
 
 
 
