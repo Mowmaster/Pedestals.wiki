@@ -20,9 +20,20 @@
 <details>
 <summary>Machine Upgrades</summary>
 
+* [[Quarry]]
+* [[Teleporter]]
+* [[Furnace]]
+* [[Crusher]]
+* [[Sawmill]]
+* [[Potion Diffuser]]
+
+</details>
+
+<details>
+<summary>Functional Upgrades</summary>
+
 * [[Item Dropper]]
 * [[Block Placer]]
-* [[Quarry]]
 * [[Block Breaker]]
 * [[Tree Chopper]]
 * [[Mushroom Chopper]]
@@ -30,10 +41,6 @@
 * [[Harvester]]
 * [[Grower]]
 * [[Magnet]]
-* [[Teleporter]]
-* [[Furnace]]
-* [[Crusher]]
-* [[Sawmill]]
 * [[Crafter]]
 * [[Cobble Generator]]
 * [[Void]]
@@ -41,7 +48,6 @@
 * [[Shearer]]
 * [[Auto Attacker]]
 * [[Fan]]
-* [[Potion Diffuser]]
 
 </details>
 
