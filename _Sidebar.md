@@ -81,6 +81,10 @@
 * [[Energy Export]]
 * [[Energy Relay]]
 * [[Energy Tank]]
+* [[Energy Quarry]]
+* [[Energy Furnace]]
+* [[Energy Crusher]]
+* [[Energy Sawmill]]
 
 </details>
 
