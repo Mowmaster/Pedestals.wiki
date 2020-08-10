@@ -77,6 +77,7 @@
 <details>
 <summary>Energy Transport</summary>
 
+* [[Pedestal Energy Network]]
 * [[Energy Import]]
 * [[Energy Export]]
 * [[Energy Relay]]
