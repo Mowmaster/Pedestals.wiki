@@ -2,19 +2,20 @@
 - Link to VDoc: [LINK](https://youtu.be/b0iFUoqnp4U)
 - This is a general Overview of the enchants available, more detailed info will be included in the individual upgrades documentation.
 
-### Pedestal Upgrades can be Enchanted with up to 5 Different Enchantments
+### Pedestal Upgrades can be Enchanted with up to 7 Different Enchantments
 - Pedestal Capacity
 - Pedestal Range
 - Pedestal Speed
 - Pedestal Area
+- Pedestal Advanced
 - Silktouch (Vanilla)
 - Fortune (Vanilla)
 
 The first 4 Can be enchanted directly onto the upgrades using an enchanting table, the enchanting upgrade, or with books in the anvil/ anvil upgrade.    
 Another option available if you dont want the randomness of an enchanting table, is by using [[Focused Enchantable Books]].    
-The last 2 (Vanilla) enchantments **HAVE** to be applied using the Anvil Upgrade.
+The last 3 enchantments **HAVE** to be applied using the [[Exp Anvil]] Upgrade.
 
-## Pedestal Capacity
+# Pedestal Capacity
 (Light Grey or Aqua Tooltip Text)
 
 Generally this will increase the amount of items being handled by an upgrade, with XP upgrades it will increase the amount of xp the upgrade can handle and store.
@@ -32,7 +33,7 @@ Generally this will increase the amount of items being handled by an upgrade, wi
 There are some exceptions to this norm, like the Crafting Upgrade, which maxes out at 16 'crafts' at one time, or the XP Upgrades which max XP capacity can range from 10 levels to 1000000 levels of storage.
 
 
-## Pedestal Range
+# Pedestal Range
 (White Tooltip Text)
 
 This Enchant increases the range or area of effect of upgrades, **Tooltip Examples** Include:
@@ -49,7 +50,7 @@ Range usually is a height/depth distance(Above or below the pedestal respective 
 - 5 : 16 Blocks
 
 
-## Pedestal Speed
+# Pedestal Speed
 (Red Tooltip Text)
 
 Speed refers to the how often the upgrades function will execute, as of now, **Tooltip Examples** include: "Operational Speed"
@@ -70,7 +71,7 @@ Speed refers to the how often the upgrades function will execute, as of now, **T
 - 4 : 10x Speed (20 ticks Delay)
 - 5 : 20x Speed (10 tick Delay)
 
-## Pedestal Area
+# Pedestal Area
 
 This Enchant Controls The "Effected Area"or AOE of specific upgrades.
 
@@ -85,6 +86,14 @@ This Enchant Controls The "Effected Area"or AOE of specific upgrades.
 - 5 : 13x(Y)x13
 
 The Soft Cap to an upgrades 'AOE' is enchant level 5, but this can be "OverCombined" in the [[Exp Anvil]] Upgrade to get increased 'AOE' beyond the Soft Cap.
+
+# Pedestal Advanced
+
+This Enchant Allows for Upgrades that use an 'inventory below' them to be able to the inventory of any entity as well.
+
+### There is only 1 Level of this Enchantment
+
+This Enchantment can only be gotten by enchanting the [[Focused Enchantable Books]] (Advanced) at level 92 or above, the [[Exp Enchanter]] can be used for this.
 
 
 # Vanilla Enchants
