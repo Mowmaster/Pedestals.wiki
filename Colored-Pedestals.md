@@ -21,14 +21,20 @@ Make yourself some Color Pallets. (You can re-use Colored Pallets too)
 - 1x Linking Tool
 - (A good supply of Red Green and Blue Dye)
 
-Pallets can be colored using RGB into 64 different types.
-First throw up to 3 of each color on the ground, next throw however many Pallets you want to make colored onto the ground, lastly r-click the ground nearby with the Linking Tool to make Colored Pallets, these can be used on newly placed pedestals to color them. (Pedestals keep their color when broken)
+![InWorldCrafting_Small](https://user-images.githubusercontent.com/10681506/90027540-4633a080-dc7e-11ea-9b48-acf2b979f26e.png)    
+**Pallets can be colored using RGB into 64 different types.**
+- First throw up to 3 of each color on the ground.
+- Next throw however many Pallets you want to make colored onto the ground.
+- Lastly r-click the ground nearby with the Linking Tool to make Colored Pallets.
 
 ![Colored Pallet Crafting](https://media.giphy.com/media/J2ISLDOlfvdWEjGsxh/giphy.gif)
 
-### If you see a specific colored pedestal you like, use F3+H (Item Durability Tooltips) the pedestal tooltip will say "pedestals:pedestal/stone###" The ### is how many of each RGB color is used to make that color.
+### Step 3:
+Using Colored Pallets on Pedestals.
 
-![pedestals tooltip](https://user-images.githubusercontent.com/10681506/88012390-6e950880-cadf-11ea-88cc-3d98e24214e0.png)
+![UseOnPedestalCrafting_Small](https://user-images.githubusercontent.com/10681506/90025453-b856b600-dc7b-11ea-91da-d74f17a3eeb9.png)    
+**Colored Pallets can be used on newly placed or existing pedestals to color them.**
+- Right click any pedestal with a Colored Pallet right after you've just placed it down.    
+- Once Colored it will Keep its color when broken.
 
-This Example shows a pedestal that was colored with the combination, 3 Red, 1 Green, 0 Blue.
 
