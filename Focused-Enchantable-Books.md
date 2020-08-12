@@ -12,7 +12,10 @@ Due to the nature of these books, they can only be combined with items using the
 ![FocusCapacity](https://user-images.githubusercontent.com/10681506/90071110-9b8da300-dcba-11ea-8547-ddae8d00ac0f.png)    
 
 ## Focus: Area
-![FocusArea](https://user-images.githubusercontent.com/10681506/90071109-9b8da300-dcba-11ea-8a68-6dde0143af20.png)    
+![FocusArea](https://user-images.githubusercontent.com/10681506/90071109-9b8da300-dcba-11ea-8a68-6dde0143af20.png) 
+### Note:    
+Apart From the 3 Enchantments Above, this is the only enchantment that can benefit from being 'Over Combined' with the [[Exp Anvil]] setup.    
+An example for this is the ability to increase the AOE of the quarry above the soft cap of 13xRANGEx13
 
 ## Focus: Advanced
 ![FocusAdvanced](https://user-images.githubusercontent.com/10681506/90071108-9af50c80-dcba-11ea-9e20-2faf176e3cf5.png)  
