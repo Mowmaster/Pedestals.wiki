@@ -18,7 +18,7 @@
 <summary>[[Upgrades]]</summary>
 
 <details>
-<summary>Machine Upgrades</summary>
+<summary>[[Machine Upgrades]]</summary>
 
 * [[Quarry]]
 * [[Teleporter]]
