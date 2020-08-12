@@ -1,11 +1,16 @@
-- These Books Will Only Accept 1 Enchant when used in an enchanting table/enchanting upgrade. Due to the nature of these books, they can only be combined with items using the [[Exp Anvil]] Upgrade.
+- These Books Will Only Accept 1 Enchant when used in an enchanting table/[[Exp Enchanter]]. Due to the nature of these books, they can only be combined with items using the [[Exp Anvil]] Upgrade.
 
-    - Focus: Speed (Recipe: Book + Diamond)
+## Focus: Speed
+![FocusSpeed](https://user-images.githubusercontent.com/10681506/90071112-9c263980-dcba-11ea-8fee-fdfd636b53f4.png)    
 
-    - Focus: Range (Recipe: Book + Gold)
+## Focus: Range
+![FocusRange](https://user-images.githubusercontent.com/10681506/90071111-9b8da300-dcba-11ea-976e-efd47a400fd1.png)    
 
-    - Focus: Capacity (Recipe: Book + Emerald)
+## Focus: Capacity
+![FocusCapacity](https://user-images.githubusercontent.com/10681506/90071110-9b8da300-dcba-11ea-8547-ddae8d00ac0f.png)    
 
-    - Focus: Area (Recipe: Book + Iron)
+## Focus: Area
+![FocusArea](https://user-images.githubusercontent.com/10681506/90071109-9b8da300-dcba-11ea-8a68-6dde0143af20.png)    
 
-    - Focus: Advanced (Recipe: Book + Nether Star)
+## Focus: Advanced
+![FocusAdvanced](https://user-images.githubusercontent.com/10681506/90071108-9af50c80-dcba-11ea-9e20-2faf176e3cf5.png)    
