@@ -13,4 +13,7 @@
 ![FocusArea](https://user-images.githubusercontent.com/10681506/90071109-9b8da300-dcba-11ea-8a68-6dde0143af20.png)    
 
 ## Focus: Advanced
-![FocusAdvanced](https://user-images.githubusercontent.com/10681506/90071108-9af50c80-dcba-11ea-9e20-2faf176e3cf5.png)    
+![FocusAdvanced](https://user-images.githubusercontent.com/10681506/90071108-9af50c80-dcba-11ea-9e20-2faf176e3cf5.png)  
+### Note:    
+This Item is the only item in game able to be enchanted with the "Advanced Enchantment" using the [[Exp Enchanter]] or other suitable enchanter that can enchant at level 92 or above.
+* Modpack makers, if you do not want players to have the ability to use this enchantment, you may remove the recipe for this item and it should remove any way to get the enchantment in game.  
