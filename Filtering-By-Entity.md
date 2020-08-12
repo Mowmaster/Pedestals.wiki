@@ -10,4 +10,6 @@ These Below Blocks are Supported:
 * Emerald - Targets Players
 * Diamond - Targets Monsters
 * Gold - Targets Animals
+* Lapis - Targets Flying Mobs
 * Iron - Targets Creatures
+* Coal - Targets Mobs
