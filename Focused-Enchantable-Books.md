@@ -1,4 +1,6 @@
-- These Books Will Only Accept 1 Enchant when used in an enchanting table/[[Exp Enchanter]]. Due to the nature of these books, they can only be combined with items using the [[Exp Anvil]] Upgrade.
+## Description:    
+These Books Will Only Accept 1 Enchant when used in an enchanting table / [[Exp Enchanter]].    
+Due to the nature of these books, they can only be combined with items using the [[Exp Anvil]] Upgrade.
 
 ## Focus: Speed
 ![FocusSpeed](https://user-images.githubusercontent.com/10681506/90071112-9c263980-dcba-11ea-8fee-fdfd636b53f4.png)    
