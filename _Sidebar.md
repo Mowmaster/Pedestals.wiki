@@ -26,6 +26,10 @@
 * [[Crusher]]
 * [[Sawmill]]
 * [[Potion Diffuser]]
+* [[Energy Quarry]]
+* [[Energy Furnace]]
+* [[Energy Crusher]]
+* [[Energy Sawmill]]
 
 </details>
 
