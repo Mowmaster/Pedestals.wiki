@@ -65,6 +65,21 @@
 </details>
 
 <details>
+<summary>[[Filters]]</summary>
+
+* [[Filter Enchanted]]
+* [[Filter Item]]
+* [[Filter ItemStack]]
+* [[Filter Mod]]
+* [[Filter Food]]
+* [[Filter Tag]]
+* [[Filter Enchant Count]]
+* [[Filter Enchant Fuzzy]]
+* [[Filter Enchant Exact]]
+
+</details>
+
+<details>
 <summary>Exp Transport</summary>
 
 * [[Exp Magnet]]
