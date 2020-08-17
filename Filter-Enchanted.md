@@ -1,0 +1,1 @@
+Only Allows Incoming items that are Enchanted, to pass through.
