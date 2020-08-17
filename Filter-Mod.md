@@ -1,0 +1,2 @@
+Only allows matching items from the 'below' inventory with the same mod to pass through.    
+For example if you have a vanilla minecraft stick in the 'below' inventory, any vanilla minecraft item will pass through the pedestal.
