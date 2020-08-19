@@ -16,7 +16,7 @@
     - Will prevent being teleported to (if connected to a [[Teleporter]] upgraded pedestal)
 - Pedestals Emit Redstone when a comparator has been set to read its inventory. (Like any other inventory)
     - You can create some custom routing situations with pedestals just using the redstone control.
-### Pedestal Upgrades
+### Pedestal Augments
 These Upgrades only effect the rate at which a pedestal SENDS items, so there is no need to upgrade both a sender and receiver unless the receiver sends its items to a chained receiver.
 - Speed Upgrade
     - Crafted with the [[Linking Tool]] and a diamond.
