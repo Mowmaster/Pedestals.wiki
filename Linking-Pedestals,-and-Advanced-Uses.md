@@ -11,7 +11,7 @@
 
 ### Redstone Control
 - A pedestal powered by redstone:
-    - Cannot be sent Items or Exp.
+    - Cannot be sent Items, Exp, Energy, or Fluids.
     - Will prevent its [Upgrade](Upgrades) from functioning.
     - Will prevent being teleported to (if connected to a [[Teleporter]] upgraded pedestal)
 - Pedestals Emit Redstone when a comparator has been set to read its inventory. (Like any other inventory)
