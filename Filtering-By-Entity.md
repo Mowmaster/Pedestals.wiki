@@ -8,7 +8,7 @@ There are a few Upgrades that determine their targets based on a block below the
 These Below Blocks are Supported:
 * **Netherite** - Usually has special amplified effects.
 * **Emerald** - Targets Players
-* **Diamond** - Targets Monsters _(Zombies, Creepers, Skellies, Blaze, Most of your Hostile Mobs [But Not Slimes])
+* **Diamond** - Targets Monsters _(Zombies, Creepers, Skellies, Blaze, Most of your Hostile Mobs [But Not Slimes])_
 * **Gold** - Targets Animals _(Horses, Pigs, Cows, Sheep, Most of your Passive Mobs)_
 * **Lapis** - Targets Flying Mobs _(Bats, Phantoms)_
 * **Iron** - Targets Creatures _(Monsters + Animals)_
