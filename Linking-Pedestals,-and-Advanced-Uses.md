@@ -18,11 +18,11 @@
     - You can create some custom routing situations with pedestals just using the redstone control.
 ### Pedestal Augments
 These Upgrades only effect the rate at which a pedestal SENDS items, so there is no need to upgrade both a sender and receiver unless the receiver sends its items to a chained receiver.
-- Speed Upgrade
+- Pedestal Speed Augment
     - Crafted with the [[Linking Tool]] and a diamond.
     - 5 Upgrades can be used on a pedestal as a time.
     - The Speed Upgrade decreases the delay when sending items from 20ticks(default), 10t, 5t, 3t, 2t, 1t.
-- Capacity Upgrade
+- Pedestal Transfer Capacity Augment
     - Crafted with the [[Linking Tool]] and an emerald.
     - 5 Upgrades can be used on a pedestal as a time.
     - The Capacity Upgrade Increases the amount of items sent per interval, from 4items(default), 8i, 16i, 32i, 48i, 64i.
