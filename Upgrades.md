@@ -19,6 +19,7 @@
 * [[Exp Enchanter]]
 * [[Exp Anvil]]
 * [[Exp Grindstone]]
+* [[Filtered Import]]
 * [[Import]]
 * [[Export]]
 * [[Restock]]
