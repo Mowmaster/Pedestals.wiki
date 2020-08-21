@@ -88,6 +88,13 @@
 * [[Filtered Export Mod]]
 * [[Filtered Export Food]]
 * [[Filtered Export Enchanted]]
+* [[Filtered Restock]]
+* [[Filtered Magnet Item]]
+* [[Filtered Magnet Item Blacklist]]
+* [[Filtered Magnet ItemStack]]
+* [[Filtered Magnet ItemStack Blacklist]]
+* [[Filtered Magnet Mod]]
+* [[Filtered Magnet Mod Blacklist]]
 
 </details>
 
