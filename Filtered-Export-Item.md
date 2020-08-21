@@ -1,0 +1,1 @@
+Compares Incoming Items to those in the inventory below. Will only accept and insert matching items.
