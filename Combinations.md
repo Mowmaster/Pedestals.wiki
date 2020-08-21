@@ -8,6 +8,7 @@ These are the current upgrades for this category.
 * [[Filtered Export Mod]]
 * [[Filtered Export Food]]
 * [[Filtered Export Enchanted]]
+* [[Filtered Restock Export]]
 * [[Filtered Magnet Item]]
 * [[Filtered Magnet Item Blacklist]]
 * [[Filtered Magnet ItemStack]]
