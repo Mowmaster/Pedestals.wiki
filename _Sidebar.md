@@ -80,6 +80,18 @@
 </details>
 
 <details>
+<summary>[[Combinations]]</summary>
+
+* [[Filtered Import]]
+* [[Filtered Export Item]]
+* [[Filtered Export ItemStack]]
+* [[Filtered Export Mod]]
+* [[Filtered Export Food]]
+* [[Filtered Export Enchanted]]
+
+</details>
+
+<details>
 <summary>Exp Transport</summary>
 
 * [[Exp Magnet]]
