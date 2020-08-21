@@ -1,0 +1,1 @@
+Compares Incoming ItemStacks to those in the inventory below. Will only accept and insert matching ItemStacks.
