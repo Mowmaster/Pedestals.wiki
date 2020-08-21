@@ -1,0 +1,1 @@
+Will only accept and insert food items.
