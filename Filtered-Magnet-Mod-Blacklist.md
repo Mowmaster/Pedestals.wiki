@@ -1,0 +1,1 @@
+Will Gather up Items in the area around it, and if they dont match the mod of the items in the below inventory, it will put them in the pedestal.
