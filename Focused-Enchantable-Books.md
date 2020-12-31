@@ -1,3 +1,6 @@
+### YouTube Video over this topic found here: [A Guide To Pedestals - EP6: Focused Books](https://www.youtube.com/watch?v=lEV3PGByqgc&list=PLGf2GqfaSfvenNQMkkfqjaOV13FU_hhNY&index=6)
+
+
 ## Description:    
 These Books Will Only Accept 1 Enchant when used in an enchanting table / [[Exp Enchanter]].    
 Due to the nature of these books, they can only be combined with items using the [[Exp Anvil]] Upgrade.
