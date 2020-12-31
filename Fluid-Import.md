@@ -1,1 +1,2 @@
 Imports fluids from items (inserted in the pedestal) or tanks (below the pedestal) into the PFN.
+Items that are in the pedestal, will be automatically sent to a connected pedestal once they are empty of fluid.
