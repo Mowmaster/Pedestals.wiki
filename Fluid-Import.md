@@ -1,0 +1,1 @@
+Imports fluids from items (inserted in the pedestal) or tanks (below the pedestal) into the PFN.
