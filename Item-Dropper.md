@@ -1,3 +1,6 @@
+### YouTube Video over this topic found here: [A Guide To Pedestals - EP10: Dropper Upgrade](https://www.youtube.com/watch?v=0nWePij44ig&list=PLGf2GqfaSfvenNQMkkfqjaOV13FU_hhNY&index=10)
+
+
 ## Crafting recipe
 Crafted from any pedestal upgrade + dropper  
 
