@@ -1,1 +1,1 @@
-This can store large amounts of fluid
+This can store large amounts of fluid provided from the PFN, also, with the Upgrade tool in the players off hand, and this upgrade in hand, the fluid inside can be voided when shift + right clicking any block.
