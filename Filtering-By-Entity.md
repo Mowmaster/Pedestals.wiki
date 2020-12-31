@@ -1,3 +1,5 @@
+### YouTube Video over this topic found here: [A Guide To Pedestals - EP8: Entity Filtering](https://www.youtube.com/watch?v=xKqoYUHemY0&list=PLGf2GqfaSfvenNQMkkfqjaOV13FU_hhNY&index=8&t=17s)
+
 There are a few Upgrades that determine their targets based on a block below them.
 * [[Auto Attacker]]
 * [[Fan]]
