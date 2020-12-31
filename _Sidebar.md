@@ -142,6 +142,7 @@
 <details>
 <summary>(Purple Boarder) Ender Upgrades</summary>
 
+* [[Ender Transporting]]
 * [[Ender Import]]
 * [[Ender Export]]
 
