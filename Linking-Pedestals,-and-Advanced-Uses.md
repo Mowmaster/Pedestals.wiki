@@ -1,4 +1,7 @@
-# Watch the VDOC HERE: [VDOC - 4](https://youtu.be/XGGle1-FohQ)
+### YouTube Videos over the topics found here: 
+- [A Guide To Pedestals - EP3: Linking](https://www.youtube.com/watch?v=J0Cdae1BW1U&list=PLGf2GqfaSfvenNQMkkfqjaOV13FU_hhNY&index=3&t=2s)
+- [A Guide To Pedestals - EP4: Redstone Controls](https://www.youtube.com/watch?v=0_EFpmiO00Q&list=PLGf2GqfaSfvenNQMkkfqjaOV13FU_hhNY&index=4)
+- [A Guide To Pedestals - EP5: Pedestal Augments](https://www.youtube.com/watch?v=RBopcOe2sao&list=PLGf2GqfaSfvenNQMkkfqjaOV13FU_hhNY&index=5)
 
 ### Pedestal Linking
 - Shift + R-Click with the [[Linking Tool]] on the pedestal that will be RECEIVING items.
@@ -16,6 +19,7 @@
     - Will prevent being teleported to (if connected to a [[Teleporter]] upgraded pedestal)
 - Pedestals Emit Redstone when a comparator has been set to read its inventory. (Like any other inventory)
     - You can create some custom routing situations with pedestals just using the redstone control.
+
 ### Pedestal Augments
 These Upgrades only effect the rate at which a pedestal SENDS items, so there is no need to upgrade both a sender and receiver unless the receiver sends its items to a chained receiver.
 - Pedestal Speed Augment
