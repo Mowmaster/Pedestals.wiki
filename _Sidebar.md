@@ -98,7 +98,7 @@
 </details>
 
 <details>
-<summary>Exp Transport</summary>
+<summary>(Green Boarder) Exp Upgrades</summary>
 
 * [[Exp Magnet]]
 * [[Exp Relay]]
@@ -112,7 +112,7 @@
 </details>
 
 <details>
-<summary>Energy Transport</summary>
+<summary>(Red Boarder) Energy Upgrades</summary>
 
 * [[Pedestal Energy Network]]
 * [[Energy Import]]
@@ -123,6 +123,27 @@
 * [[Energy Furnace]]
 * [[Energy Crusher]]
 * [[Energy Sawmill]]
+
+</details>
+
+<details>
+<summary>(Blue Boarder) Fluid Upgrades</summary>
+
+* [[Pedestal Fluid Network]]
+* [[Fluid Import]]
+* [[Fluid Export]]
+* [[Fluid Relay]]
+* [[Fluid Tank]]
+* [[Fluid Pump]]
+* [[Fluid Drain]]
+
+</details>
+
+<details>
+<summary>(Purple Boarder) Ender Upgrades</summary>
+
+* [[Ender Import]]
+* [[Ender Export]]
 
 </details>
 
