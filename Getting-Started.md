@@ -1,4 +1,4 @@
-### Watch the VDoc here: [Link](https://youtu.be/5MExvRjENAw)
+### YouTube Video over this topic found here: [A Guide To Pedestals - EP1: Intro](https://www.youtube.com/watch?v=aaB57tc-PW4&list=PLGf2GqfaSfvenNQMkkfqjaOV13FU_hhNY&index=1&t=3s)
 
 **Materials needed to get started:**
 
