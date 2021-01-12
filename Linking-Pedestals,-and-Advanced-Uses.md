@@ -12,7 +12,7 @@
 - Sender Pedestals can send to a MAX of 8 Receiver Pedestals.
 - Receiver Pedestals can receive from ANY number of Sender Pedestals.
 
-###Redstone Control
+### Redstone Control
 A pedestal powered by redstone:
 Cannot be sent Items, Exp, Energy, or Fluids.
 Will prevent its Upgrade from functioning.
