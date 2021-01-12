@@ -13,7 +13,7 @@
 - Receiver Pedestals can receive from ANY number of Sender Pedestals.
 
 ### Redstone Control
-- A pedestal powered by redstone:
+A pedestal powered by redstone:
 - Cannot be sent Items, Exp, Energy, or Fluids.
 - Will prevent its Upgrade from functioning.
 - Will prevent being teleported to (if connected to a Teleporter upgraded pedestal)
