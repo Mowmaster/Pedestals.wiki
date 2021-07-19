@@ -98,7 +98,7 @@
 </details>
 
 <details>
-<summary>(Green Boarder) Exp Upgrades</summary>
+<summary>(Green Border) Exp Upgrades</summary>
 
 * [[Exp Magnet]]
 * [[Exp Relay]]
@@ -112,7 +112,7 @@
 </details>
 
 <details>
-<summary>(Red Boarder) Energy Upgrades</summary>
+<summary>(Red Border) Energy Upgrades</summary>
 
 * [[Pedestal Energy Network]]
 * [[Energy Import]]
@@ -127,7 +127,7 @@
 </details>
 
 <details>
-<summary>(Blue Boarder) Fluid Upgrades</summary>
+<summary>(Blue Border) Fluid Upgrades</summary>
 
 * [[Pedestal Fluid Network]]
 * [[Fluid Import]]
@@ -140,7 +140,7 @@
 </details>
 
 <details>
-<summary>(Purple Boarder) Ender Upgrades</summary>
+<summary>(Purple Border) Ender Upgrades</summary>
 
 * [[Ender Transporting]]
 * [[Ender Import]]
