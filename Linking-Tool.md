@@ -8,4 +8,6 @@
 
 This is how to make the Linking Tool, this is a multipurpose item required to craft a lot of the basic items in the mod, get details about upgraded pedestals, and Link pedestals together.
 
-For now, a more indepth guide, is available for 1.18, pedestals is included in this 1.18 mod, and the content is very similar as its based off pedestals for [Linking Tools](https://github.com/Mowmaster/Dust/wiki/Linking-Tools)
+For now, a more indepth guide, is available for 1.18, pedestals is included in this 1.18 mod, and the content is very similar as its based off pedestals for 1.16
+
+- [Linking Tools](https://github.com/Mowmaster/Dust/wiki/Linking-Tools)
