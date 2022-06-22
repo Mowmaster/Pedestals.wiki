@@ -1,0 +1,14 @@
+- Currently Allowed tools that can be inserted
+
+    - DiggerItem
+    - SwordItem
+    - ProjectileWeaponItem
+    - TridentItem
+    - ToolActions.PICKAXE_DIG
+    - ToolActions.AXE_DIG
+    - ToolActions.SHOVEL_DIG
+    - ToolActions.HOE_DIG
+    - ToolActions.SWORD_SWEEP
+    - ToolActions.SWORD_DIG
+    - ToolActions.SHEARS_HARVEST
+    - ToolActions.SHEARS_DIG
