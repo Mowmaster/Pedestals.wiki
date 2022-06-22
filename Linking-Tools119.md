@@ -25,7 +25,7 @@ Any `forge:gem`, with any `forge:rod`, on a `minecraft:bookshelf`.
 ![linkingtool_crafting](https://user-images.githubusercontent.com/10681506/175075260-1afab822-47b7-468f-af6f-2a71066bf3ee.png)
 
 
-## [[Interactions]]
+## [Interactions](https://github.com/Mowmaster/Pedestals/wiki/Interactions119)
 - Crouch Right Click `Tool not Glowing` **on Pedestal Block** (Stores Blocks Location and makes the tool Glow)
 - Crouch Right Click `Tool Glowing` **on Pedestal Block** (Links this Block to the Location of the Block you have Stored in the Tool Based on the Tools 'Rule')
 - Crouch Right Click **in Air** (Swaps tool to the 'other one' Linking --> Backwards, or Backwards --> Linking)
