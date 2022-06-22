@@ -1,0 +1,15 @@
+![image](https://user-images.githubusercontent.com/10681506/144768511-b006112b-23f4-48ee-8b8b-325eb2e8c06b.png)
+
+## Crafting
+
+- Similar to the [Linking Tools](https://github.com/Mowmaster/Pedestals/wiki/Linking-Tools119), but it uses any `forge:ingots/gold`, `forge:rods`, on a `minecraft:bookshelf`
+
+![upgradetool_crafting](https://user-images.githubusercontent.com/10681506/175114023-58967555-71a8-422a-96cb-a45b735c9dad.png)
+
+## [Interactions](https://github.com/Mowmaster/Pedestals/wiki/Interactions119)
+- Left Click `Tool in Offhand` **on Pedestal Block** (Removes the inserted [Upgrade](https://github.com/Mowmaster/Pedestals/wiki/Upgrades119))
+- Crouch Right Click **in Air** (Swaps tool to the 'other tools')
+    - [Upgrade Tool](https://github.com/Mowmaster/Pedestals/wiki/Upgrade-Tool119) Swaps to [Tool Swapper](https://github.com/Mowmaster/Pedestals/wiki/Tool-Swapper119)
+    - [Tool Swapper](https://github.com/Mowmaster/Pedestals/wiki/Tool-Swapper119) Swaps to [Filter Tool](https://github.com/Mowmaster/Pedestals/wiki/Filter-Tool119)
+    - [Filter Tool](https://github.com/Mowmaster/Pedestals/wiki/Filter-Tool119) Swaps to [Tag Tool](https://github.com/Mowmaster/Pedestals/wiki/Tag-Tool119)
+    - [Tag Tool](https://github.com/Mowmaster/Pedestals/wiki/Tag-Tool119) Swaps to [Upgrade Tool](https://github.com/Mowmaster/Pedestals/wiki/Upgrade-Tool119)
