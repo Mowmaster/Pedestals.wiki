@@ -41,7 +41,7 @@
     * [Tool Swapper](https://github.com/Mowmaster/Pedestals/wiki/Tool-Swapper119)
     * [Tag Tool](https://github.com/Mowmaster/Pedestals/wiki/Tag-Tool119)
     * [Dev Tool](https://github.com/Mowmaster/Pedestals/wiki/Dev-Tool119)
-* [[Upgrades]]  [](https://github.com/Mowmaster/Pedestals/wiki/119)
+* [Upgrades](https://github.com/Mowmaster/Pedestals/wiki/Upgrades119)
     * [Upgrade Base](https://github.com/Mowmaster/Pedestals/wiki/Upgrade-Base119)
     * [Import](https://github.com/Mowmaster/Pedestals/wiki/Import119)
     * [Export](https://github.com/Mowmaster/Pedestals/wiki/Export119)
