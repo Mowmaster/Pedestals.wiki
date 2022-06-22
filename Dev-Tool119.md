@@ -1,0 +1,1 @@
+Currently the only use is to put the item in the `offhand` in order to be able to break pedestals when in creative mode.
