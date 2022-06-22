@@ -1,4 +1,6 @@
-## There are many `Specific` miscellaneous  items that can be inserted into a pedestal, each has its own unique effect on it.
-There is also some misc Details a player might want to be knowledgable of before hand.
+## There are a few Misc Interactions pedestals have that are outside the general scope of what everything else does...
+![image](https://user-images.githubusercontent.com/10681506/175107699-0741e647-7cfc-4cb0-83d6-5d5231231c18.png)
 
-![image](https://user-images.githubusercontent.com/10681506/144727583-1c8abbdc-152e-40cf-925d-0997ec3ef34e.png)
+* [Redstone IO](https://github.com/Mowmaster/Pedestals/wiki/Redstone-IO119)
+* [Buckets](https://github.com/Mowmaster/Pedestals/wiki/Buckets119)
+* [When Broken](https://github.com/Mowmaster/Pedestals/wiki/When-Broken119)
