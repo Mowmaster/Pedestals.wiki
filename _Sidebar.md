@@ -1,6 +1,9 @@
 ### PEDESTALS ###
+# 1.19
 
-<details open>
+
+# 1.16
+<details>
 <summary>[[Getting Started]]</summary>
 
 * [[Enchantments]]
