@@ -3,7 +3,7 @@
 - Filters can be inserted into block. Doing so filters what can be inserted / extracted from that block.
 - Because [Pedestals](https://github.com/Mowmaster/Pedestals/wiki/Pedestals119) can simultaneously transfer , filters have adapted with having 4 'Modes' that can be setup to work simultaneously as well.
 
-## Interactions 
+## [Interactions](https://github.com/Mowmaster/Pedestals/wiki/Interactions119) 
 - Crouch Right Click `Filter in Offhand` **on Inventory** (Sets the items in the Inventory as the Filters 'Inventory' to Filter By)
     - ![image](https://user-images.githubusercontent.com/10681506/175176850-e052e8eb-1ea3-450a-b21a-efcf5a665ef7.png)
     ![image](https://user-images.githubusercontent.com/10681506/175177054-33542370-271d-498a-bf06-fffa0c894efb.png)
