@@ -69,8 +69,8 @@
 <summary>Info For Pack Devs</summary>
 
 * [Configs](https://github.com/Mowmaster/Pedestals/wiki/Configs119)
-    * [Pedestal Defaults](https://github.com/Mowmaster/Pedestals/wiki/Pedestal-Defaults119)
-    * [Augments](https://github.com/Mowmaster/Pedestals/wiki/Augments119)
+    * [Pedestal Defaults](https://github.com/Mowmaster/Pedestals/wiki/PedestalConfig119)
+    * [Augments](https://github.com/Mowmaster/Pedestals/wiki/AugmentsConfig119)
 
 </details>
 
