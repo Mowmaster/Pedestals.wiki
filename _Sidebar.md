@@ -62,6 +62,11 @@
     * [Round Robin](https://github.com/Mowmaster/Pedestals/wiki/Round-Robin119)
     * [No Collide](https://github.com/Mowmaster/Pedestals/wiki/No-Collide119)
     * [Particle and Render](https://github.com/Mowmaster/Pedestals/wiki/Particle-and-Render119)
+    * [Capacity](https://github.com/Mowmaster/Pedestals/wiki/CapacityAugment119)
+    * [Speed](https://github.com/Mowmaster/Pedestals/wiki/SpeedAugment119)
+    * [Range](https://github.com/Mowmaster/Pedestals/wiki/RangeAugment119)
+    * [Storage](https://github.com/Mowmaster/Pedestals/wiki/StorageAugment119)
+
 
 </details>
 
