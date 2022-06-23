@@ -1,4 +1,4 @@
-## Tiered Speed Augments
+## Tiered Range Augments
 
 ![image](https://user-images.githubusercontent.com/10681506/175217912-77825d77-fd50-4d5d-ac0a-84de71683ad2.png)
 
