@@ -1,4 +1,4 @@
-## Tiered Speed Augments
+## Tiered Storage Augments
 
 ![image](https://user-images.githubusercontent.com/10681506/175219483-1d00f34c-4d0d-4e55-80fe-8ddab7fdc3e0.png)
 
