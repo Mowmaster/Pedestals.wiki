@@ -11,6 +11,6 @@
 
 ### How it Works
 - Checks the Configured Filter Inventory for Items/Fluids that have matching Mods to the Item/Fluid Passing Through.
-    - Exmample#1 A filter with `Stone`, and a `Pedestal` in it would allow any items from **Vanilla Minecraft** or the mod **Dust** to pass through.
+    - Exmample#1 A filter with `Stone`, and a `Pedestal` in it would allow any items from **Vanilla Minecraft** or the mod **Pedestals** to pass through.
 
 ## [Interactions](https://github.com/Mowmaster/Pedestals/wiki/Filters119#interactions)
