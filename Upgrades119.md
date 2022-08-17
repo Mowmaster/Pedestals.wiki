@@ -5,6 +5,9 @@
 - [Upgrade Base](https://github.com/Mowmaster/Pedestals/wiki/Upgrade-Base119)
 - [Import](https://github.com/Mowmaster/Pedestals/wiki/Import119)
 - [Export](https://github.com/Mowmaster/Pedestals/wiki/Export119)
+- [Magnet](https://github.com/Mowmaster/Pedestals/wiki/Magnet119)
+- [Material Generator](https://github.com/Mowmaster/Pedestals/wiki/MaterialGenerator119)
+
 
 ## [Interactions](https://github.com/Mowmaster/Pedestals/wiki/Interactions119)
 - Right Click `Upgrade in Offhand` (Inserts the Upgrade into the Block)
