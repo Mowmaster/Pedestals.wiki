@@ -36,3 +36,27 @@
 ## [Interactions](https://github.com/Mowmaster/Pedestals/wiki/Interactions119)
 - Right Click `Upgrade in Offhand` (Inserts the Upgrade into the Block)
 - For Upgrade Removal see: [Upgrade Tool](https://github.com/Mowmaster/Pedestals/wiki/Upgrade-Tool119)
+
+- Upgrades that have a 'Work Area' need the area setup before they can be used.
+- Right Click (on Block) `Upgrade In Mainhand` will add a single block point to the list
+- Right Click (in Air) `Upgrade In Mainhand` will clear the currently selected list
+- Alt Pressed (in inventory) will show the selected Positions
+
+![image](https://user-images.githubusercontent.com/10681506/209961526-bc116370-b81d-4a47-bfb4-1f167e849c7c.png)
+
+- Crouch Right Click (on Block) `Upgrade In Mainhand` will add one of 2 possible points needed to create a 'box' selection area
+- Crouch Right Click (in Air) `Upgrade In Mainhand` will clear the currently selected list
+- Alt Pressed (in inventory) will show the selected Positions
+
+![image](https://user-images.githubusercontent.com/10681506/209961478-5cfa1eaf-02fe-429a-ad70-74a2a9e86690.png)
+
+
+- These points and Boxes can be seen with the pedestal linking range overlay activated, red means out of range, green means within range. (In most cases, selections outside the pedestals linking range will prevent the upgrade from functioning AND prevent the overlay from disappearing)
+
+![image](https://user-images.githubusercontent.com/10681506/209961727-95d6a3f6-0531-4853-88ca-928f2ef89256.png)
+![image](https://user-images.githubusercontent.com/10681506/209961857-2e95a483-ca4b-46c6-9216-8b837afc7eef.png)
+
+![image](https://user-images.githubusercontent.com/10681506/209961785-b6ed52f4-6b98-4607-8606-ef59d98574b8.png)
+![image](https://user-images.githubusercontent.com/10681506/209961899-f96f52b1-3a21-4293-b537-7c1c1fff9f60.png)
+
+
