@@ -84,6 +84,7 @@
     * [Mod Filter](https://github.com/Mowmaster/Pedestals/wiki/Mod-Filter119)
     * [Restricted Filter](https://github.com/Mowmaster/Pedestals/wiki/Restricted-Filter119)
     * [Tag Filter](https://github.com/Mowmaster/Pedestals/wiki/Tag-Filter119)
+    * [Tag Getter](https://github.com/Mowmaster/Pedestals/wiki/TagGetter119)
 * [Augments](https://github.com/Mowmaster/Pedestals/wiki/Augments119)
     * [Round Robin](https://github.com/Mowmaster/Pedestals/wiki/Round-Robin119)
     * [No Collide](https://github.com/Mowmaster/Pedestals/wiki/No-Collide119)
