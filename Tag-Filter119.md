@@ -10,7 +10,7 @@
 ![image](https://user-images.githubusercontent.com/10681506/144800075-084bad37-850e-4197-bb8b-273735e99e1f.png)
 
 ### How it Works
-- Checks the Configured Filter Inventory for Items that have been renamed to the names of Tags.
+- Checks the Configured Filter Inventory for Items that have been renamed to the names of Tags OR [Tag Getters](https://github.com/Mowmaster/Pedestals/wiki/TagGetter119).
     - Exmample#1 A filter with 2x cobblestone, the first cobblestone has been renamed to `forge:stone`, and the second to `forge:gems`. Any Stone, Smooth Granite/Andesite/Diorite could pass (They match the `forge:stone` tag), as well as any Diamonds or Emeralds (These match the `forge:gems` tag).
 
 ## [Interactions](https://github.com/Mowmaster/Pedestals/wiki/Filters119#interactions)
