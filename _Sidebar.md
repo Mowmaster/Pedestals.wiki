@@ -13,6 +13,7 @@
 * [Auto Linking](https://github.com/Mowmaster/Pedestals/wiki/Auto-Linking119)
 * [Interactions](https://github.com/Mowmaster/Pedestals/wiki/Interactions119)
 * [Transfer Types](https://github.com/Mowmaster/Pedestals/wiki/Transfer-Types119)
+* [PedestalHUD](https://github.com/Mowmaster/Pedestals/wiki/PedestalHUD119)
 * [Modifiers](https://github.com/Mowmaster/Pedestals/wiki/Modifiers119)
 * [Misc](https://github.com/Mowmaster/Pedestals/wiki/Misc119)
     * [Redstone IO](https://github.com/Mowmaster/Pedestals/wiki/Redstone-IO119)
