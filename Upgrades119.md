@@ -43,6 +43,8 @@
 - For Upgrade Removal see: [Upgrade Tool](https://github.com/Mowmaster/Pedestals/wiki/Upgrade-Tool119)
 
 ## Work Area
+![image](https://user-images.githubusercontent.com/10681506/226907138-6d3dbf2c-0c8a-4620-9185-7afc475b34f2.png)
+
 - Upgrades that have a 'Work Area' need the area setup before they can be used.
  - See [Work Cards](https://github.com/Mowmaster/Pedestals/wiki/Work-Cards119) for more info for setting those up.
 
