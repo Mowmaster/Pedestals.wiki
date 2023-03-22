@@ -46,7 +46,11 @@
     * [Upgrade Base](https://github.com/Mowmaster/Pedestals/wiki/Upgrade-Base119)
     * [Import](https://github.com/Mowmaster/Pedestals/wiki/Import119)
     * [Export](https://github.com/Mowmaster/Pedestals/wiki/Export119)
-    * [Crafter]https://github.com/Mowmaster/Pedestals/wiki/Crafter119
+    * [Crafter](https://github.com/Mowmaster/Pedestals/wiki/Crafter119)
+    * [RF Generator](https://github.com/Mowmaster/Pedestals/wiki/RFGenerator119)
+    * [Smelter](https://github.com/Mowmaster/Pedestals/wiki/Smelter119)
+    * [Smoker](https://github.com/Mowmaster/Pedestals/wiki/Smoker119)
+    * [Blast Furnace](https://github.com/Mowmaster/Pedestals/wiki/BlastFurnace119)
 * [Work Cards](https://github.com/Mowmaster/Pedestals/wiki/Work-Cards119)
     * [Work Area](https://github.com/Mowmaster/Pedestals/wiki/Card_WorkArea119)
     * [Work Locations](https://github.com/Mowmaster/Pedestals/wiki/Card_WorkLocations119)
