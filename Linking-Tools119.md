@@ -26,6 +26,8 @@ Any `forge:gem`, with any `forge:rod`, on a `minecraft:bookshelf`.
 
 
 ## [Interactions](https://github.com/Mowmaster/Pedestals/wiki/Interactions119)
+![image](https://user-images.githubusercontent.com/10681506/226909111-a381160e-a9e3-473e-ad6f-e029fc0175eb.png)
+- Right Click `Mainhand` **on Pedestal Block** (Toggles Linking Area HUD and Shows Currently Linked Pedestals In Order)
 - Crouch Right Click `Tool not Glowing` **on Pedestal Block** (Stores Blocks Location and makes the tool Glow)
 - Crouch Right Click `Tool Glowing` **on Pedestal Block** (Links this Block to the Location of the Block you have Stored in the Tool Based on the Tools 'Rule')
 - Crouch Right Click **in Air** (Swaps tool to the 'other one' Linking --> Backwards, or Backwards --> Linking)
