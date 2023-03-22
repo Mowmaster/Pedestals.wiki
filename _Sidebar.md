@@ -46,6 +46,7 @@
     * [Upgrade Base](https://github.com/Mowmaster/Pedestals/wiki/Upgrade-Base119)
     * [Import](https://github.com/Mowmaster/Pedestals/wiki/Import119)
     * [Export](https://github.com/Mowmaster/Pedestals/wiki/Export119)
+    * [Crafter]https://github.com/Mowmaster/Pedestals/wiki/Crafter119
 * [Work Cards](https://github.com/Mowmaster/Pedestals/wiki/Work-Cards119)
     * [Work Area](https://github.com/Mowmaster/Pedestals/wiki/Card_WorkArea119)
     * [Work Locations](https://github.com/Mowmaster/Pedestals/wiki/Card_WorkLocations119)
