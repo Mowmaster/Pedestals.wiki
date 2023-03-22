@@ -9,7 +9,7 @@
 - NONE
 
 ## Modes
-![image](https://user-images.githubusercontent.com/10681506/226934548-4a35e712-c262-4386-926a-63cbd24c0db8.png)
+![image](https://user-images.githubusercontent.com/10681506/226941794-22cfa84e-9ea4-4a94-8e3d-81385404d6fe.png)
 
 - Since [Pedestals](https://github.com/Mowmaster/Pedestals/wiki/Pedestals119) can simultaneously Transfer Items, Fluids, Energy, and Experience, the Upgrade Can Switch Modes to accommodate UnPackaging any of the 4 you need.
   - While 'Item mode' is an option, the Packager cannot package items, as they take up the output slot for packages.
