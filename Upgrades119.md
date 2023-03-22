@@ -30,6 +30,11 @@
 - [UnBottler](https://github.com/Mowmaster/Pedestals/wiki/UnBottler119)
 - [Packager](https://github.com/Mowmaster/Pedestals/wiki/Packager119)
 - [Unpackager](https://github.com/Mowmaster/Pedestals/wiki/Unpackager119)
+- [Crafter](https://github.com/Mowmaster/Pedestals/wiki/Crafter119)
+- [RF Generator](https://github.com/Mowmaster/Pedestals/wiki/RFGenerator119)
+- [Smelter](https://github.com/Mowmaster/Pedestals/wiki/Smelter119)
+- [Smoker](https://github.com/Mowmaster/Pedestals/wiki/Smoker119)
+- [Blast Furnace](https://github.com/Mowmaster/Pedestals/wiki/BlastFurnace119)
 - [Material Generator](https://github.com/Mowmaster/Pedestals/wiki/Generator119)
 
 
@@ -37,6 +42,7 @@
 - Right Click `Upgrade in Offhand` (Inserts the Upgrade into the Block)
 - For Upgrade Removal see: [Upgrade Tool](https://github.com/Mowmaster/Pedestals/wiki/Upgrade-Tool119)
 
+## Work Area
 - Upgrades that have a 'Work Area' need the area setup before they can be used.
  - See [Work Cards](https://github.com/Mowmaster/Pedestals/wiki/Work-Cards119) for more info for setting those up.
 
