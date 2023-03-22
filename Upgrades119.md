@@ -2,9 +2,23 @@
 
 ### Upgrades Go inside pedestals, to give them additional functions. Inserted upgrades will display on 4 sides of the pedestal unless an inserted [Render Augment](https://github.com/Mowmaster/Pedestals/wiki/Particle-and-Render119) is set to not render it.
 
+# Completed Wiki Pages
+
 - [Upgrade Base](https://github.com/Mowmaster/Pedestals/wiki/Upgrade-Base119)
 - [Import](https://github.com/Mowmaster/Pedestals/wiki/Import119)
 - [Export](https://github.com/Mowmaster/Pedestals/wiki/Export119)
+- [Bottler](https://github.com/Mowmaster/Pedestals/wiki/Bottler119)
+- [UnBottler](https://github.com/Mowmaster/Pedestals/wiki/UnBottler119)
+- [Packager](https://github.com/Mowmaster/Pedestals/wiki/Packager119)
+- [Unpackager](https://github.com/Mowmaster/Pedestals/wiki/Unpackager119)
+- [Crafter](https://github.com/Mowmaster/Pedestals/wiki/Crafter119)
+- [RF Generator](https://github.com/Mowmaster/Pedestals/wiki/RFGenerator119)
+- [Smelter](https://github.com/Mowmaster/Pedestals/wiki/Smelter119)
+- [Smoker](https://github.com/Mowmaster/Pedestals/wiki/Smoker119)
+- [Blast Furnace](https://github.com/Mowmaster/Pedestals/wiki/BlastFurnace119)
+
+# Incomplete Wiki Pages
+
 - [Magnet](https://github.com/Mowmaster/Pedestals/wiki/Magnet119)
 - [Breaker](https://github.com/Mowmaster/Pedestals/wiki/Breaker119)
 - [Placer](https://github.com/Mowmaster/Pedestals/wiki/Placer119)
@@ -26,17 +40,7 @@
 - [Auto Breeder](https://github.com/Mowmaster/Pedestals/wiki/Breeder119)
 - [Auto Attacker](https://github.com/Mowmaster/Pedestals/wiki/Attacker119)
 - [Fan](https://github.com/Mowmaster/Pedestals/wiki/Fan119)
-- [Bottler](https://github.com/Mowmaster/Pedestals/wiki/Bottler119)
-- [UnBottler](https://github.com/Mowmaster/Pedestals/wiki/UnBottler119)
-- [Packager](https://github.com/Mowmaster/Pedestals/wiki/Packager119)
-- [Unpackager](https://github.com/Mowmaster/Pedestals/wiki/Unpackager119)
-- [Crafter](https://github.com/Mowmaster/Pedestals/wiki/Crafter119)
-- [RF Generator](https://github.com/Mowmaster/Pedestals/wiki/RFGenerator119)
-- [Smelter](https://github.com/Mowmaster/Pedestals/wiki/Smelter119)
-- [Smoker](https://github.com/Mowmaster/Pedestals/wiki/Smoker119)
-- [Blast Furnace](https://github.com/Mowmaster/Pedestals/wiki/BlastFurnace119)
 - [Material Generator](https://github.com/Mowmaster/Pedestals/wiki/Generator119)
-
 
 ## [Interactions](https://github.com/Mowmaster/Pedestals/wiki/Interactions119)
 - Right Click `Upgrade in Offhand` (Inserts the Upgrade into the Block)
