@@ -1,4 +1,4 @@
-###  (1.16 ONLY)
+#  (1.16 ONLY)
 
 ## Crafting 
 An Upgrade Base + a Diamond Sword
