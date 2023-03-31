@@ -1,3 +1,5 @@
+#  (1.16 ONLY) - Check Sidebar for 1.19 Entries
+
 Pedestals Has a few Upgrades that fall under the Term "Machine" in how they Function:
 
 1. All Non-Energy Upgrades require some sort of solid fuels to be dropped onto the pedestal to power them.
