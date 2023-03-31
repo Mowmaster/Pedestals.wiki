@@ -1,3 +1,5 @@
+#  (1.16 ONLY) - Check Sidebar for 1.19 Entries
+
 Crafted with the Breaker, Magnet, Filter(any), and Smelter Upgrades.
 
 Functions similar to the tree chopper, except it breaks blocks. 
