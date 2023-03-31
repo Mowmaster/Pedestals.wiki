@@ -1,3 +1,5 @@
+#  (1.16 ONLY) - Check Sidebar for 1.19 Entries
+
 Combination Upgrades are a functional combination of two or more upgrades. 
 
 These are the current upgrades for this category.
