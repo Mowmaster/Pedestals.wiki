@@ -1,3 +1,5 @@
+#  (1.16 ONLY) - Check Sidebar for 1.19 Entries
+
 Crafted with the Upgrade Base and an Ender Pearl.
 
 - Can be enchanted with Speed and Range, default is 1 teleport per second and entity spawns directly below the connected pedestal (based on pedestal direction)
