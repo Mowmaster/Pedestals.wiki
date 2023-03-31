@@ -1,4 +1,4 @@
-#  (1.16 ONLY)
+#  (1.16 ONLY) - Check Sidebar for 1.19 Entries
 
 ## Crafting 
 An Upgrade Base + a Diamond Sword
