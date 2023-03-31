@@ -1,3 +1,5 @@
+#  (1.16 ONLY) - Check Sidebar for 1.19 Entries
+
 **This upgrade consumes exp, it cannot transfer exp out.**    
 The exp anvil can repair items in the inventory 'below' using its stored xp, the repair cost is similar to the mending enchantment.    
 
