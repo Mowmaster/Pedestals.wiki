@@ -1,3 +1,5 @@
+#  (1.16 ONLY) - Check Sidebar for 1.19 Entries
+
 There are 3 crafter upgrades, (1x1), (2x2), and (3x3).
 
 They all work on the same simple principle. 
