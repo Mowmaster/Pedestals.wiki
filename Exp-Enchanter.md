@@ -1,3 +1,5 @@
+#  (1.16 ONLY) - Check Sidebar for 1.19 Entries
+
 **This upgrade consumes exp, it cannot transfer exp out.**    
 Similar to a normal enchanting table, this enchanter requires book shelves, or some block with enchanting power to be placed around it, the exception is, it can receive enchanting power from book shelves stacked 3 high.    
 
