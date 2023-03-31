@@ -1,1 +1,3 @@
+#  (1.16 ONLY) - Check Sidebar for 1.19 Entries
+
 - This upgrade requires an inventory below it, this upgrade will pull enchanted items out of the inventory below it and grind the enchant off leaving the unenchanted item in the pedestal to be removed. The enchants that got "ground" off are converted into xp and will be stored in the upgrades internal buffer, which can be extracted by connecting it to another exp upgrade that consumes or stores xp.
