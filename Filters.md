@@ -1,3 +1,4 @@
+#  (1.16 ONLY) - Check Sidebar for 1.19 Entries
 
 ## **How Filters "Work"**
 When a pedestal sends items to another pedestal, it 'asks' that receiver pedestal if it can accept the items. If the receiver pedestal has a filter upgrade in it, the receiver checks the inventory below for any matching/allowed items, and will reply to the sender with a yes or no if it can or can't accept the incoming items
