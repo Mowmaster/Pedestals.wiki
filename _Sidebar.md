@@ -40,6 +40,7 @@
     * [Upgrade Tool](https://github.com/Mowmaster/Pedestals/wiki/Upgrade-Tool119)
     * [Tool Swapper](https://github.com/Mowmaster/Pedestals/wiki/Tool-Swapper119)
     * [Filter Tool](https://github.com/Mowmaster/Pedestals/wiki/Filter-Tool119)
+    * [Work Tool](https://github.com/Mowmaster/Pedestals/wiki/Work-Tool119)
     * [Tag Tool](https://github.com/Mowmaster/Pedestals/wiki/Tag-Tool119)
     * [Dev Tool](https://github.com/Mowmaster/Pedestals/wiki/Dev-Tool119)
 * [Upgrades](https://github.com/Mowmaster/Pedestals/wiki/Upgrades119)
