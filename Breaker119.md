@@ -20,7 +20,7 @@
   - Work (Area) Automatically creates a list of ALL block positions from the selected area (box) and on a loop breaks all blocks.
   - Work (Locations) Breaks blocks in a loop, ordered based on how the work card was setup.
 
-## [Filter](https://github.com/Mowmaster/Pedestals/wiki/Filters119) Compatability
+## [Filter](https://github.com/Mowmaster/Pedestals/wiki/Filters119) Compatibility
 - Works with 'Machine' Type filters, will only break blocks based on how the filter was setup.
   - Tag Filter (Machines)
   - Block Filter (Exact)
