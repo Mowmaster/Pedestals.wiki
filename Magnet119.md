@@ -5,7 +5,8 @@
 - Need an [Upgrade Base](https://github.com/Mowmaster/Pedestals/wiki/Upgrade-Base119) copper, iron ingots, and redstone dust.
 
 ## Modes
-- Since [Pedestals](https://github.com/Mowmaster/Pedestals/wiki/Pedestals119) can simultaneously Transfer Items, Fluids, Energy, and Experience, the Upgrade Can Switch Modes to accommodate Importing any of the 4 you need.
+- Since [Pedestals](https://github.com/Mowmaster/Pedestals/wiki/Pedestals119) can simultaneously Transfer Items, Fluids, Energy, and Experience, the Upgrade Can Switch Modes to accommodate Importing any of the 5 you need.
+
 ![image](https://user-images.githubusercontent.com/10681506/232178866-8ab1d33f-f77a-4e41-b60b-6738fd857730.png)
 
 ## [Interactions](https://github.com/Mowmaster/Pedestals/wiki/Interactions119)
