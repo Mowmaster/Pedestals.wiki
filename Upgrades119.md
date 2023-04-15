@@ -8,6 +8,9 @@
 - [Import](https://github.com/Mowmaster/Pedestals/wiki/Import119)
 - [Export](https://github.com/Mowmaster/Pedestals/wiki/Export119)
 - [Magnet](https://github.com/Mowmaster/Pedestals/wiki/Magnet119)
+- [Breaker](https://github.com/Mowmaster/Pedestals/wiki/Breaker119)
+- [Placer](https://github.com/Mowmaster/Pedestals/wiki/Placer119)
+- [Filler](https://github.com/Mowmaster/Pedestals/wiki/Filler119)
 - [Bottler](https://github.com/Mowmaster/Pedestals/wiki/Bottler119)
 - [UnBottler](https://github.com/Mowmaster/Pedestals/wiki/UnBottler119)
 - [Packager](https://github.com/Mowmaster/Pedestals/wiki/Packager119)
@@ -20,9 +23,6 @@
 
 # Incomplete Wiki Pages
 
-- [Breaker](https://github.com/Mowmaster/Pedestals/wiki/Breaker119)
-- [Placer](https://github.com/Mowmaster/Pedestals/wiki/Placer119)
-- [Filler](https://github.com/Mowmaster/Pedestals/wiki/Filler119)
 - [Quarry](https://github.com/Mowmaster/Pedestals/wiki/Quarry119)
 - [Chopper](https://github.com/Mowmaster/Pedestals/wiki/Chopper119)
 - [Harvester](https://github.com/Mowmaster/Pedestals/wiki/Harvester119)
