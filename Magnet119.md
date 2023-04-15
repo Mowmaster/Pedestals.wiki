@@ -25,3 +25,33 @@
 ## [On Collide](https://github.com/Mowmaster/Pedestals/wiki/No-Collide119) Features (needs augment inserted)
 - When the Player Collides with the Pedestal, The Upgrade will try to suck items/fluid from buckets/or xp from the players inventory, while respecting the 'Mode' and Filter in the pedestal.
 
+## [Modification Infusion]()
+- Speed (decreases the delay between picking up each dropped entity[items or xp orbs])
+
+![image](https://user-images.githubusercontent.com/10681506/232183380-8c475644-3563-4d2d-9b4a-689e4aed698a.png)
+![image](https://user-images.githubusercontent.com/10681506/232183388-b0b7919f-6c22-4c35-bb5c-a6ae6fec04ed.png)
+
+- Super Speed (If space in the pedestal allows, every operation tick, it will collect ALL item Entities in the Selected Area)
+
+![image](https://user-images.githubusercontent.com/10681506/232183832-11bbc3c9-fc4a-4c9a-b93b-f90713dd55d9.png)
+
+- Energy Capacity (How much energy will be sucked out of the item containing energy)
+
+![image](https://user-images.githubusercontent.com/10681506/232183841-def2cf49-38b6-4680-9dce-8b0b0f72307f.png)
+![image](https://user-images.githubusercontent.com/10681506/232183846-6ede8554-3c3f-4cf9-a4ab-393183df885a.png)
+
+- XP Capacity (how much xp can be sucked out of entity/item containing xp)[Modifier value is in levels]
+
+![image](https://user-images.githubusercontent.com/10681506/232183869-2038be2f-e294-4046-a4ef-ed3fdd05def0.png)
+![image](https://user-images.githubusercontent.com/10681506/232183858-84436896-ae15-42ec-a0a6-e3e8fef0ffc8.png)
+
+- Range (Work Area Selection Range, The blue box when you right click an upgrade tool on the pedestal with the upgrade)
+
+![image](https://user-images.githubusercontent.com/10681506/232183528-9bfaafa9-8f0d-4527-b9ad-22ca3d670066.png)
+![image](https://user-images.githubusercontent.com/10681506/232183549-89c44dd8-f36f-444d-b594-ca686bd7ad74.png)
+
+- Area (How large the selection box can be [square radius with 8 being the default radius]) _Config Option for Pack devs_
+
+![image](https://user-images.githubusercontent.com/10681506/232183664-3960d90b-cf0d-4ac6-807a-2998910955cd.png)
+
+
