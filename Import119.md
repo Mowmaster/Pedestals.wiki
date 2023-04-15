@@ -12,30 +12,21 @@
 
 ![image](https://user-images.githubusercontent.com/10681506/144773684-75b8efce-af38-4058-9f95-7992c74561e6.png)
 
-### There are 15 Modes in total, each has a Color that corresponds to the Type of material being transferred.
-- Items (Yellow Color)
+### There are 5 Modes in total, each has a Color that corresponds to the Type of material being transferred. Each mode can be toggled on/off(no icon) default is all modes are enabled.
+- Items (Yellow)
 - Fluids (Blue)
 - Energy (Red)
 - Experience (Green)
-- Items / Fluid
-- Items / Energy
-- Items / Experience
-- Items / Fluid / Energy
-- Items / Fluid / Experience
-- Items / Energy / Experience
-- Items / Fluid / Energy / Experience
-- Fluid / Energy
-- Fluid / Experience
-- Energy / Experience
-- Fluid / Energy / Experience
+- Dust (Purple)
 
 ## [Interactions](https://github.com/Mowmaster/Pedestals/wiki/Interactions119)
 
 - Crouch Right Click `Upgrade in Offhand` **in Air** (Cycles the Upgrades 'Mode')
+- Right Click `Upgrade in Offhand` **in Air** (toggles on/off the modes function)
 - Right Click `Upgrade in Offhand` **on Pedestal Block** (Inserts Upgrade)
 
 ## Uses
-- Imports items/fluids/energy/xp from the 'Below' Inventory into the Pedestal.
+- Imports items/fluids/energy/xp/dust from the 'Below' Inventory into the Pedestal.
 
 ![image](https://user-images.githubusercontent.com/10681506/144772163-ad9f7919-3854-48ed-b767-0417c51fd149.png)
 
