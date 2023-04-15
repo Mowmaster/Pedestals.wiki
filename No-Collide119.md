@@ -1,4 +1,9 @@
-## There are times when you may not want to interact with something...
+# Collision Effect Augment
+
+![image](https://user-images.githubusercontent.com/10681506/232179702-9d60b43a-4de2-4067-bce1-39379df8e185.png)
+
+
+## There are times when you may want to pull items from in-world or from players/mobs
 
 ![image](https://user-images.githubusercontent.com/10681506/144734380-21b95307-671c-464a-b77a-19142e188b99.png)
 
@@ -9,8 +14,8 @@
 
 
 ### Effects
-- Disables All 'On Collide' Effects on the [Pedestal](https://github.com/Mowmaster/Pedestals/wiki/Pedestals119)
-- Disables the 'On Collide' Effects of the [Upgrade](https://github.com/Mowmaster/Pedestals/wiki/Upgrades119)
+- Enables All 'On Collide' Effects on the [Pedestal](https://github.com/Mowmaster/Pedestals/wiki/Pedestals119)
+- Enables the 'On Collide' Effects of the [Upgrade](https://github.com/Mowmaster/Pedestals/wiki/Upgrades119)
 
 ### [Interactions](https://github.com/Mowmaster/Pedestals/wiki/Interactions119)
 - Left Click `Specific Item in Offhand` (Removes a **Single** `Specific Item` from the Pedestal)
