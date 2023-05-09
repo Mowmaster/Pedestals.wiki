@@ -5,6 +5,7 @@
 # Completed Wiki Pages
 
 - [Upgrade Base](https://github.com/Mowmaster/Pedestals/wiki/Upgrade-Base119)
+- [Modification Infusion](https://github.com/Mowmaster/Pedestals/wiki/ModificationInfusion)
 - [Import](https://github.com/Mowmaster/Pedestals/wiki/Import119)
 - [Export](https://github.com/Mowmaster/Pedestals/wiki/Export119)
 - [Magnet](https://github.com/Mowmaster/Pedestals/wiki/Magnet119)
