@@ -61,6 +61,8 @@
     * [Smelter](https://github.com/Mowmaster/Pedestals/wiki/Smelter119)
     * [Smoker](https://github.com/Mowmaster/Pedestals/wiki/Smoker119)
     * [Blast Furnace](https://github.com/Mowmaster/Pedestals/wiki/BlastFurnace119)
+    * [Material Generator](https://github.com/Mowmaster/Pedestals/wiki/Generator119)
+
 * [Work Cards](https://github.com/Mowmaster/Pedestals/wiki/Work-Cards119)
     * [Work Area](https://github.com/Mowmaster/Pedestals/wiki/Card_WorkArea119)
     * [Work Locations](https://github.com/Mowmaster/Pedestals/wiki/Card_WorkLocations119)
