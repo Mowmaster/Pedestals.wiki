@@ -21,6 +21,7 @@
 - [Smelter](https://github.com/Mowmaster/Pedestals/wiki/Smelter119)
 - [Smoker](https://github.com/Mowmaster/Pedestals/wiki/Smoker119)
 - [Blast Furnace](https://github.com/Mowmaster/Pedestals/wiki/BlastFurnace119)
+- [Material Generator](https://github.com/Mowmaster/Pedestals/wiki/Generator119)
 
 # Incomplete Wiki Pages
 
@@ -41,7 +42,6 @@
 - [Auto Breeder](https://github.com/Mowmaster/Pedestals/wiki/Breeder119)
 - [Auto Attacker](https://github.com/Mowmaster/Pedestals/wiki/Attacker119)
 - [Fan](https://github.com/Mowmaster/Pedestals/wiki/Fan119)
-- [Material Generator](https://github.com/Mowmaster/Pedestals/wiki/Generator119)
 
 ## [Interactions](https://github.com/Mowmaster/Pedestals/wiki/Interactions119)
 - Right Click `Upgrade in Offhand` (Inserts the Upgrade into the Block)
