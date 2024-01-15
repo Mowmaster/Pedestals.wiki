@@ -99,6 +99,7 @@
 * [Configs](https://github.com/Mowmaster/Pedestals/wiki/Configs119)
     * [Pedestal Defaults](https://github.com/Mowmaster/Pedestals/wiki/PedestalConfig119)
     * [Augments](https://github.com/Mowmaster/Pedestals/wiki/AugmentsConfig119)
+    * [Infusions](https://github.com/Mowmaster/Pedestals/wiki/Infusions119)
 
 </details>
 
