@@ -1,6 +1,6 @@
 Infusions have quite a few options and can be added to Upgrades to provide additional functionality
 
-Full List of infusions Via Code
+Full List of Infusions nbt tag names
 ```
 upgradespeed
 upgradedamagecapacity
