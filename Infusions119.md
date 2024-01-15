@@ -1,5 +1,27 @@
 Infusions have quite a few options and can be added to Upgrades to provide additional functionality
 
+Full List of infusions Via Code
+```
+upgradespeed
+upgradedamagecapacity
+upgradeblockcapacity
+upgradeitemcapacity
+upgradefluidcapacity
+upgradeenergycapacity
+upgradexpcapacity
+upgradedustcapacity
+upgradearea
+upgraderange
+upgrademagnet
+upgradegentle
+upgradesuperspeed
+upgradeentitystorage
+upgraderemotestorage
+upgradeoperatetobedrock
+upgraderemovedurabilitycost
+upgraderepairtool
+```
+
 Remove Durability Cost
 - Can be used when the config to require tool durability is set to true
 - pack dev will need to add a recipe, the nbt tag for this is `upgraderemovedurabilitycost` with a max value needed of 1 to activate its full effects
