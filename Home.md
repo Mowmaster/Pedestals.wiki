@@ -1,5 +1,8 @@
 ### Welcome to the Pedestals wiki!
 
+If the Wiki Doesn't Cover your Topic, visit the discord!
+- [Link](https://discord.gg/MJaRHcMx5K)
+
 # For 1.19+ Users:
 ### Pedestals now requires [MowLib](https://www.curseforge.com/minecraft/mc-mods/mowlib) to be installed in order to work.
 
